@@ -9,7 +9,7 @@ This repository hosts **production-ready Apptainer container recipes** for bioin
 | Tool          | Version    | Description                                                                | Recipe File       |
 | ------------- | ---------- | -------------------------------------------------------------------------- | ----------------- |
 | `bedtools`    | 2.31.1     | The swiss army knife for genome arithmetic                                 | `bedtools.def`    |
-| `bcftools`    | 1.23.1     | Utilities for variant calling and manipulating VCFs and BCFs.              | `bcftools.def`    |
+| `bcftools`    | 1.24       | Utilities for variant calling and manipulating VCFs and BCFs.              | `bcftools.def`    |
 | `bwa`         | 0.7.19     | Burrow-Wheeler Aligner for short-read alignment                            | `bwa.def`         |
 | `bwa-mem2`    | 2.3        | The next version of bwa-mem                                                | `bwa-mem2.def`    |
 | `deepsomatic` | 1.9.0      | Analysis pipeline that uses a deep neural network to call somatic variants | `deepsomatic.def` |
