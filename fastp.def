@@ -19,7 +19,7 @@ From: ubuntu:22.04
     cmake --install build
     cd ..     
     rm -rf highway
-    git clone --depth 1 --branch v1.3.6 https://github.com/OpenGene/fastp
+    git clone --depth 1 --branch v1.4.0 https://github.com/OpenGene/fastp
     cd fastp
     make -j
     make install

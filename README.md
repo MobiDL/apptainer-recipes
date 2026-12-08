@@ -14,7 +14,7 @@ This repository hosts **production-ready Apptainer container recipes** for bioin
 | `bwa-mem2`    | 2.3        | The next version of bwa-mem                                                | `bwa-mem2.def`    |
 | `deepsomatic` | 1.9.0      | Analysis pipeline that uses a deep neural network to call somatic variants | `deepsomatic.def` |
 | `deepvariant` | 1.9.0      | Analysis pipeline that uses a deep neural network to call genetic variants | `deepvariant.def` |
-| `fastp`       | 1.3.6      | Fastq pre-processing tool                                                  | `fastp.def`       |
+| `fastp`       | 1.4.0      | Fastq pre-processing tool                                                  | `fastp.def`       |
 | `jvarkit`     | 2026.04.30 | Java utilities for Bioinformatics                                          | `jvarkit.def`     |
 | `GATK4`       | 4.7.0.0    | The Genome Analysis ToolKit 4                                              | `GATK4.def`       |
 | `minibwa`     | 0.7        | Successor of bwa-mem for short-read alignment                              | `minibwa.def`     |
